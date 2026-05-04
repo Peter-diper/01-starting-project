@@ -56,4 +56,4 @@ const Counter = memo(function Counter({ initialCount }) {
   );
 });
 
-export
+export default Counter;
